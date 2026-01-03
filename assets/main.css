@@ -1,0 +1,19 @@
+.navbar-nav .nav-item a:hover{
+color:blue; 
+}
+ .navbar-nav a {
+    transition-property: color;
+    transition-duration: 1.2s;
+    transition-delay: .2;
+   
+}
+.collapse button:hover{
+    background-color:dimgrey;
+}
+.collapse input:hover{
+ border-color: cadetblue; 
+ border-style:inherit; 
+}
+.nav-item a{
+    color:teal;
+}
